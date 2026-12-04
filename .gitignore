@@ -1,0 +1,31 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Keep data, computed results and execution reports outside this repository
+*.csv
+*.tsv
+*.xlsx
+*.xlsm
+*.sav
+*.json
+*.jsonl
+*.parquet
+*.pkl
+*.pickle
+*.joblib
+*.zip
+*.pdf
+*.docx
+private_*/
+results/
+real_results/
+sensitivity_67_results/
+smoke_check/
+
+# Credentials
+.env
+.env.*
